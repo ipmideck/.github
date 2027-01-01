@@ -2,7 +2,7 @@
 
 IPMIDeck is a self-hosted web dashboard for servers with a BMC (iDRAC, iLO, IMM, XCC). It reads the sensors, sets the fan speed and turns servers on and off over IPMI, from one page in your browser.
 
-[![The IPMIDeck dashboard with temperatures, fans, power draw and power controls of a PowerEdge R720](https://raw.githubusercontent.com/ipmideck/IPMIDeck/main/docs/screenshots/dashboard.png)](https://github.com/ipmideck/IPMIDeck)
+[![The IPMIDeck dashboard: a PowerEdge R720 seen from above with its fan speeds and temperatures, its fans and a temperature chart](https://raw.githubusercontent.com/ipmideck/.github/main/profile/dashboard.webp)](https://github.com/ipmideck/IPMIDeck)
 
 Draw a fan curve, pick the temperature it follows, and the fans keep to it even with the browser closed. Above the safety temperature they go to 100%. The event log and the serial and part numbers of the hardware are there too.
 
